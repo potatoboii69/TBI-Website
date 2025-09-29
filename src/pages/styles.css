@@ -1,0 +1,208 @@
+/* ==========================
+   Global Variables
+========================== */
+:root {
+    --primary-orange: rgb(245, 148, 3);
+    --primary-orange-light: rgba(245, 148, 3, 0.731);
+    --primary-blue: rgb(11, 1, 34);
+    --light-bg: rgb(245, 245, 240);
+    --text-white: white;
+    --border-thickness: 1px;
+    --transition-speed: 0.3s;
+}
+
+.hover-orange:hover{
+    background-color: var(--primary-orange-light);
+    transition: 0.2s;
+}
+.orange{
+    color: var(--primary-orange);
+}
+.backgroundblue{
+    background: rgb(11, 1, 34);
+}
+.bg-offwhite {
+    background-color: #efecec; /* Slightly darker white */
+  }
+/* ==========================
+   Global Styles
+========================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light-bg);
+}
+
+/* ==========================
+   Navbar Styles
+========================== */
+
+
+#nav {
+    padding: 8px 0;
+}
+
+.navbar-brand img {
+    height: 50px;
+    width: auto;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-white);
+    padding: 8px 12px;
+    font-size: 16px;
+    transition: var(--transition-speed);
+}
+
+.nav-link:hover {
+    color: var(--primary-orange);
+}
+
+/* Navbar Collapse Animation */
+.navbar-collapse.collapsing,
+.navbar-collapse.hiding {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.navbar-collapse.show {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Responsive Navbar Padding */
+@media (max-width: 992px) {
+    #nav {
+        padding: 10px 0;
+    }
+}
+
+#img-div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================
+   Button Styles
+========================== */
+#button {
+    border: var(--border-thickness) solid;
+}
+.btn-clos{
+    color: var(--primary-orange);
+    border: none;
+    border-radius: 2px;
+    padding: 5px;
+    background: var(--primary-blue);
+}
+
+/* Background Colors */
+.backgroundblue {
+    background: var(--primary-blue);
+}
+
+.backgroundblue-hover {
+    transition: var(--transition-speed);
+}
+
+.backgroundblue-hover:hover {
+    background: var(--primary-blue);
+    color: var(--primary-orange);
+}
+.backgroundorange-hover{
+    color: #efecec;
+}
+.backgroundorange-hover:hover {
+    background: var(--primary-orange);
+    transition: var(--transition-speed);
+    color: var(--primary-blue);
+
+}
+.backgroundorange {
+    background: var(--primary-orange);
+}
+
+.shadow-ambient {
+    box-shadow: 0 4px 5px rgba(255, 165, 0, 0.7), /* Strong orange glow */
+                0 6px 5px rgba(255, 140, 0, 0.5); /* Deeper orange shade */
+    transition: var(--transition-speed);
+}
+
+.shadow-ambient:hover {
+    box-shadow: 0 6px 5px rgba(255, 165, 0, 0.9), /* Brighter on hover */
+                0 8px 5px rgba(255, 140, 0, 0.7);
+}
+
+/* ==========================
+   Swiper Styles
+========================== */
+.swiper-button-prev, .swiper-button-next {
+    color: var(--primary-orange);
+}
+
+.swiper-pagination-bullet {
+    background-color: var(--primary-orange) !important;
+    opacity: 0.7;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: var(--primary-blue) !important;
+    opacity: 1;
+}
+
+/* Fade-in effect */
+.fade-in {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeIn 0.3s ease-in forwards;
+  }
+  
+  /* Fade-out effect */
+  .fade-out {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeOut 0.2s ease-out forwards;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(0);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeOut {
+    from {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Caret transition */
+.caret-icon {
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  /* Rotate caret when dropdown is open */
+  .rotate {
+    transform: rotate(180deg);
+  }
+
+  @media (max-width: 575.98px) {
+  #Tbi-hero{
+    text-align: center;
+    font-size: 28pt;
+  }
+}
+
